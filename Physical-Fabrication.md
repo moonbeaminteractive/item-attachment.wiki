@@ -1,6 +1,9 @@
 # Physical Fabrication
 
 ## Pickups
+**Materials**
+
+**Instructions**
 
 ## Pickup Box & Key
 ### Treasure Box
