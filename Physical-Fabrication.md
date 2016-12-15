@@ -1,12 +1,10 @@
-# Physical Fabrication
-
-## Pickups
+# Pickups
 **Materials**
 
 **Instructions**
 
-## Pickup Box & Key
-### Treasure Box
+# Pickup Box & Key
+## Treasure Box
 **Materials**
 * 3/16" basswood
 * Black wood lacquer spray paint
@@ -28,7 +26,7 @@
 7. Superglue the all purpose magnet into the notch in the front piece.
 8. Assemble the box. The box should hold together without any fasteners, but use glue if necessary. 
 
-### Key
+## Key
 **Materials**
 * 3/16" basswood
 * Black wood lacquer spray paint
