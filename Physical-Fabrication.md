@@ -38,7 +38,7 @@
 9. Run the buckle band through the stitched cloth so it sticks out through both ends. 
 10. Stitch the shorter ends of the cloth together to finish the belt. 
 
-# Pickup Box & Key
+# Treasure Box & Key
 ## Treasure Box
 **Materials**
 * 3/16" basswood
