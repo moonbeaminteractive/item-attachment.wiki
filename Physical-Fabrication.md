@@ -1,7 +1,42 @@
-# Pickups
+# Pickups and Holder
 **Materials**
+* ABS
+* PCB boards
+* Chipboard
+* Spray paint in green, blue, orange, purple, yellow, and black. 
 
 **Instructions**
+
+1. 3D print the pickups and the holders.
+2. Solder solder tabs to the pickups and the holders. 
+3. Solder resistors to the pickups. 
+4. Solder the necessary circuits/wires to the tabs on the holders. 
+5. Cut the PCB boards for the pickups. 
+6. Add them to the pickups, and finish assembling the pickups. 
+7. Spray paint the pickups. Green for health, blue for shields, orange for damage, purple for mana, and yellow for nuke. 
+8. Laser cut the pickup icons on chipboard. 
+9. Use black spray paint to stencil the icons on each pickup. 
+
+#Belt
+**Materials**
+* Stiff cloth
+* Needle
+* Thread
+* Side-release buckle band
+
+
+**Instructions**
+
+1. Cut a piece of cloth 13 inches by 7 inches. 
+2. Fold the cloth in half hot dog style (so it's a long rectangle). 
+3. Place the pickup holders on the "front" of the cloth so that two are to the left side and two are to the right. Leave about 2.5 inches space in the middle of the cloth for the board. 
+4. Mark out where the pickup holders are placed. Cut two holes near each holder for the wires. Be sure that these holes will be covered up by the holders. 
+5. Thread the wires through the holes and stitch the pickup holders in place on the "front" of the cloth.
+6. Connect the wires to the board. 
+7. Secure the board to the "back" of the cloth right "behind" the pickup holders. 
+8. Stitch the cloth together on the long side. 
+9. Run the buckle band through the stitched cloth so it sticks out through both ends. 
+10. Stitch the shorter ends of the cloth together to finish the belt. 
 
 # Pickup Box & Key
 ## Treasure Box
